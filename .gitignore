@@ -1,0 +1,33 @@
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.yaml
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Node (if ever needed)
+node_modules/
+dist/
+.cache/
+
+# Python (if ever needed)
+__pycache__/
+*.pyc
+.venv/
